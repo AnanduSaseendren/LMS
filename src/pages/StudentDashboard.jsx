@@ -14,13 +14,15 @@ function StudentDashboard() {
 
     return (
 
-        <div>
+        <div className="p-10">
 
-            <h2>My Courses</h2>
+            <h1 className="text-3xl mb-6">My Courses</h1>
 
-            {courses.map((course) => (
-                <div key={course._id}>
+            {courses.map(course => (
+                <div key={course._id} className="border p-4 mb-3">
+
                     <h3>{course.title}</h3>
+
                 </div>
             ))}
 
